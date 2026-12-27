@@ -1,0 +1,12 @@
+# 煩躁胖子 Fanzao Pangzi (FZPZ)
+
+> 煩躁胖子（Fanzao Pangzi，FZPZ）是台灣設計師 Wenhao Chang的原創品牌，製作繁體中文與日文設計字型、LINE 貼圖／表情貼／主題，以及 Fanzo Motion Studio 圖片動態創作工具。
+
+Fanzao Pangzi (FZPZ) is an independent Taiwanese design brand by type designer and LINE sticker creator Wenhao Chang. It publishes original Traditional Chinese, Japanese and Latin typefaces, LINE stickers, emoji and themes, and develops Fanzo Motion Studio for animated images and transparent APNG artwork.
+
+## 主要頁面
+
+- [原創設計字型目錄](https://a8631071-blip.github.io/fzpz-fonts/): 100 多組原創字型的封面、字樣、使用範例與購買或授權連結。
+- [貼圖工作站](https://a8631071-blip.github.io/fanzo-sticker/): LINE 作品入口與創作者免費網頁工具。
+- [LINE 作品目錄](https://a8631071-blip.github.io/fanzo-sticker/line/): LINE 貼圖、表情貼與主題作品清單。
+- [Fanzo Motion Studio](https://a8631071-blip.github.io/fanzo-sticker/motion/studio/): 圖片動態創作軟體，可分開控制角色與配件、保留工程並輸出透明 APNG。
